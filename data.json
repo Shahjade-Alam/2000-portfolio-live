@@ -1,91 +1,91 @@
 {
   "MSFT": {
-    "price": 466.87,
-    "change": -2.03,
+    "price": 467.11,
+    "change": -1.98,
     "prev_close": 476.54,
     "name": "Microsoft Corporation",
     "category": "Tech / AI"
   },
   "AVGO": {
-    "price": 342.67,
-    "change": 0.68,
+    "price": 344.08,
+    "change": 1.09,
     "prev_close": 340.36,
     "name": "Broadcom Inc.",
     "category": "Semiconductors"
   },
   "V": {
-    "price": 430.47,
-    "change": -0.61,
+    "price": 430.33,
+    "change": -0.64,
     "prev_close": 433.11,
     "name": "Visa Inc.",
     "category": "Financials"
   },
   "MA": {
-    "price": 666.86,
-    "change": -0.79,
+    "price": 666.83,
+    "change": -0.8,
     "prev_close": 672.19,
     "name": "Mastercard Incorporated",
     "category": "Financials"
   },
   "SPGI": {
-    "price": 461.54,
-    "change": -1.38,
+    "price": 461.07,
+    "change": -1.48,
     "prev_close": 468.0,
     "name": "S&P Global Inc.",
     "category": "Financials"
   },
   "UNH": {
-    "price": 363.27,
-    "change": 1.12,
+    "price": 362.97,
+    "change": 1.04,
     "prev_close": 359.25,
     "name": "UnitedHealth Group Incorporated",
     "category": "Healthcare"
   },
   "COST": {
-    "price": 1095.8,
-    "change": 0.5,
+    "price": 1095.26,
+    "change": 0.46,
     "prev_close": 1090.29,
     "name": "Costco Wholesale Corporation",
     "category": "Consumer"
   },
   "AAPL": {
-    "price": 346.58,
-    "change": -1.25,
+    "price": 346.85,
+    "change": -1.17,
     "prev_close": 350.95,
     "name": "Apple Inc.",
     "category": "Tech / Hardware"
   },
   "GOOGL": {
-    "price": 291.51,
-    "change": -0.04,
+    "price": 291.71,
+    "change": 0.03,
     "prev_close": 291.63,
     "name": "Alphabet Inc.",
     "category": "Tech / AI"
   },
   "JNJ": {
-    "price": 264.48,
-    "change": -1.14,
+    "price": 264.38,
+    "change": -1.18,
     "prev_close": 267.53,
     "name": "Johnson & Johnson",
     "category": "Healthcare"
   },
   "VIG": {
-    "price": 246.55,
-    "change": 0.02,
+    "price": 246.65,
+    "change": 0.06,
     "prev_close": 246.5,
     "name": "Vanguard Div Appreciation ETF",
     "category": "Dividend ETF"
   },
   "GLDM": {
-    "price": 74.01,
-    "change": 2.18,
+    "price": 73.99,
+    "change": 2.15,
     "prev_close": 72.43,
     "name": "SPDR Gold MiniShares Trust",
     "category": "Gold"
   },
   "SPMO": {
-    "price": 130.57,
-    "change": 1.87,
+    "price": 130.73,
+    "change": 2.0,
     "prev_close": 128.17,
     "name": "Invesco S&P 500 Momentum ETF",
     "category": "Momentum ETF"
@@ -98,202 +98,202 @@
     "category": "S&P 500 ETF"
   },
   "VXUS": {
-    "price": 80.89,
-    "change": 0.17,
-    "prev_close": 80.76,
+    "price": 81.29,
+    "change": 0.28,
+    "prev_close": 81.06,
     "name": "Vanguard Total International St",
     "category": "Intl ETF"
   },
   "AVUV": {
-    "price": 118.18,
-    "change": -0.66,
+    "price": 118.23,
+    "change": -0.61,
     "prev_close": 118.96,
     "name": "Avantis U.S. Small Cap Value ET",
     "category": "Small Value"
   },
   "SPYI": {
-    "price": 51.13,
-    "change": -0.02,
+    "price": 51.15,
+    "change": 0.01,
     "prev_close": 51.14,
     "name": "NEOS S&P 500 High Income ETF",
     "category": "Income ETF"
   },
   "QQQI": {
-    "price": 50.06,
-    "change": 0.62,
+    "price": 50.1,
+    "change": 0.7,
     "prev_close": 49.75,
     "name": "NEOS Nasdaq 100 High Income ETF",
     "category": "Nasdaq Income"
   },
   "IWMI": {
-    "price": 48.17,
-    "change": -0.14,
+    "price": 48.22,
+    "change": -0.03,
     "prev_close": 48.24,
     "name": "NEOS Russell 2000 High Income E",
     "category": "Income ETF"
   },
   "TSPY": {
-    "price": 23.83,
-    "change": 0.04,
+    "price": 23.86,
+    "change": 0.17,
     "prev_close": 23.82,
     "name": "TappAlpha S&P 500 Growth & Dail",
     "category": "Income ETF"
   },
   "TMGN": {
-    "price": 23.39,
-    "change": -0.72,
+    "price": 23.33,
+    "change": -0.98,
     "prev_close": 23.56,
     "name": "TappAlpha Cboe Magnificent 10 G",
     "category": "Income ETF"
   },
   "XLC": {
-    "price": 108.71,
-    "change": -1.68,
+    "price": 108.63,
+    "change": -1.75,
     "prev_close": 110.57,
-    "momentum_20d": 3.58,
+    "momentum_20d": 3.5,
     "sma_50": 107.71,
     "trend": "Bullish",
     "name": "Communication Services Select Sector SPDR",
     "category": "Communication Services",
     "recommendation": "Overweight (Buy)",
-    "reason": "Strongest 20-day momentum (3.58%) among all sectors. Also above 50-day SMA, confirming uptrend."
+    "reason": "Strongest 20-day momentum (3.5%) among all sectors. Also above 50-day SMA, confirming uptrend."
   },
   "XLY": {
-    "price": 120.82,
-    "change": -0.44,
+    "price": 120.77,
+    "change": -0.49,
     "prev_close": 121.36,
-    "momentum_20d": -1.23,
+    "momentum_20d": -1.28,
     "sma_50": 115.45,
     "trend": "Bullish",
     "name": "Consumer Discretionary Select Sector SPDR",
     "category": "Consumer Discretionary",
     "recommendation": "Market Weight (Hold)",
-    "reason": "Neutral momentum (-1.23%) \u2013 in line with sector averages."
+    "reason": "Neutral momentum (-1.28%) \u2013 in line with sector averages."
   },
   "XLP": {
-    "price": 91.75,
-    "change": 0.09,
+    "price": 91.7,
+    "change": 0.03,
     "prev_close": 91.67,
-    "momentum_20d": -0.2,
+    "momentum_20d": -0.26,
     "sma_50": 87.75,
     "trend": "Bullish",
     "name": "Consumer Staples Select Sector SPDR",
     "category": "Consumer Staples",
     "recommendation": "Overweight (Buy)",
-    "reason": "Strongest 20-day momentum (-0.2%) among all sectors. Also above 50-day SMA, confirming uptrend."
+    "reason": "Strongest 20-day momentum (-0.26%) among all sectors. Also above 50-day SMA, confirming uptrend."
   },
   "XLE": {
-    "price": 62.85,
-    "change": -1.23,
+    "price": 62.83,
+    "change": -1.27,
     "prev_close": 63.64,
-    "momentum_20d": -1.05,
+    "momentum_20d": -1.09,
     "sma_50": 64.39,
     "trend": "Bearish",
     "name": "Energy Select Sector SPDR",
     "category": "Energy",
     "recommendation": "Market Weight (Hold)",
-    "reason": "Neutral momentum (-1.05%) \u2013 in line with sector averages."
+    "reason": "Neutral momentum (-1.09%) \u2013 in line with sector averages."
   },
   "XLF": {
     "price": 56.6,
-    "change": -1.06,
+    "change": -1.07,
     "prev_close": 57.21,
-    "momentum_20d": -4.38,
+    "momentum_20d": -4.39,
     "sma_50": 55.99,
     "trend": "Bullish",
     "name": "Financial Select Sector SPDR",
     "category": "Financials",
     "recommendation": "Underweight (Avoid)",
-    "reason": "Despite bullish trend, momentum is weak (-4.38%) \u2013 wait for confirmation."
+    "reason": "Despite bullish trend, momentum is weak (-4.39%) \u2013 wait for confirmation."
   },
   "XLV": {
-    "price": 182.54,
-    "change": -0.71,
+    "price": 182.52,
+    "change": -0.72,
     "prev_close": 183.84,
-    "momentum_20d": -3.75,
+    "momentum_20d": -3.76,
     "sma_50": 178.79,
     "trend": "Bullish",
     "name": "Health Care Select Sector SPDR",
     "category": "Health Care",
     "recommendation": "Underweight (Avoid)",
-    "reason": "Despite bullish trend, momentum is weak (-3.75%) \u2013 wait for confirmation."
+    "reason": "Despite bullish trend, momentum is weak (-3.76%) \u2013 wait for confirmation."
   },
   "XLI": {
-    "price": 172.37,
-    "change": 0.87,
+    "price": 172.3,
+    "change": 0.83,
     "prev_close": 170.88,
-    "momentum_20d": 1.71,
+    "momentum_20d": 1.68,
     "sma_50": 167.45,
     "trend": "Bullish",
     "name": "Industrial Select Sector SPDR",
     "category": "Industrials",
     "recommendation": "Overweight (Buy)",
-    "reason": "Strongest 20-day momentum (1.71%) among all sectors. Also above 50-day SMA, confirming uptrend."
+    "reason": "Strongest 20-day momentum (1.68%) among all sectors. Also above 50-day SMA, confirming uptrend."
   },
   "XLB": {
-    "price": 52.19,
-    "change": 1.23,
+    "price": 52.2,
+    "change": 1.24,
     "prev_close": 51.56,
-    "momentum_20d": -3.16,
+    "momentum_20d": -3.15,
     "sma_50": 50.94,
     "trend": "Bullish",
     "name": "Materials Select Sector SPDR",
     "category": "Materials",
     "recommendation": "Market Weight (Hold)",
-    "reason": "Neutral momentum (-3.16%) \u2013 in line with sector averages."
+    "reason": "Neutral momentum (-3.15%) \u2013 in line with sector averages."
   },
   "XLRE": {
-    "price": 43.9,
-    "change": 0.26,
+    "price": 43.89,
+    "change": 0.23,
     "prev_close": 43.79,
-    "momentum_20d": -2.69,
+    "momentum_20d": -2.73,
     "sma_50": 42.73,
     "trend": "Bullish",
     "name": "Real Estate Select Sector SPDR",
     "category": "Real Estate",
     "recommendation": "Market Weight (Hold)",
-    "reason": "Neutral momentum (-2.69%) \u2013 in line with sector averages."
+    "reason": "Neutral momentum (-2.73%) \u2013 in line with sector averages."
   },
   "XLK": {
-    "price": 166.83,
-    "change": 1.68,
+    "price": 167.09,
+    "change": 1.84,
     "prev_close": 164.07,
-    "momentum_20d": -5.48,
+    "momentum_20d": -5.33,
     "sma_50": 179.97,
     "trend": "Bearish",
     "name": "Technology Select Sector SPDR",
     "category": "Technology",
     "recommendation": "Underweight (Avoid)",
-    "reason": "Weakest 20-day momentum (-5.48%) \u2013 lagging the market. Also below 50-day SMA, confirming downtrend."
+    "reason": "Weakest 20-day momentum (-5.33%) \u2013 lagging the market. Also below 50-day SMA, confirming downtrend."
   },
   "XLU": {
-    "price": 44.62,
-    "change": 0.28,
+    "price": 44.65,
+    "change": 0.34,
     "prev_close": 44.5,
-    "momentum_20d": 2.33,
+    "momentum_20d": 2.38,
     "sma_50": 42.39,
     "trend": "Bullish",
     "name": "Utilities Select Sector SPDR",
     "category": "Utilities",
     "recommendation": "Overweight (Buy)",
-    "reason": "Strongest 20-day momentum (2.33%) among all sectors. Also above 50-day SMA, confirming uptrend."
+    "reason": "Strongest 20-day momentum (2.38%) among all sectors. Also above 50-day SMA, confirming uptrend."
   },
   "XLSR": {
-    "price": 63.5,
-    "change": -0.09,
+    "price": 63.57,
+    "change": 0.02,
     "prev_close": 63.56,
-    "momentum_20d": -4.27,
+    "momentum_20d": -4.16,
     "sma_50": 65.33,
     "trend": "Bearish",
     "name": "SSGA US Sector Rotation ETF",
     "category": "Sector Rotation ETF",
     "recommendation": "Underweight (Avoid)",
-    "reason": "Weakest 20-day momentum (-4.27%) \u2013 lagging the market. Also below 50-day SMA, confirming downtrend. XLSR is SSGA's actively managed sector rotation ETF \u2013 use as a benchmark."
+    "reason": "Weakest 20-day momentum (-4.16%) \u2013 lagging the market. Also below 50-day SMA, confirming downtrend. XLSR is SSGA's actively managed sector rotation ETF \u2013 use as a benchmark."
   },
   "sector_rotation_summary": {
     "top_sector": "XLC",
-    "top_momentum": 3.58,
-    "last_updated_rotation": "2026-12-03 20:56:04"
+    "top_momentum": 3.5,
+    "last_updated_rotation": "2026-12-04 10:34:37"
   },
-  "last_updated": "2026-12-03 20:56:04"
+  "last_updated": "2026-12-04 10:34:37"
 }
