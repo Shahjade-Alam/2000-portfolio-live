@@ -167,8 +167,8 @@
     "trend": "Bullish",
     "name": "Consumer Discretionary Select Sector SPDR",
     "category": "Consumer Discretionary",
-    "recommendation": "Overweight (Buy)",
-    "reason": "Strongest 20-day momentum (4.76%) among all sectors. Also above 50-day SMA, confirming uptrend."
+    "recommendation": "Market Weight (Hold)",
+    "reason": "Neutral momentum (4.76%) \u2013 in line with sector averages."
   },
   "XLP": {
     "price": 87.26,
@@ -219,16 +219,16 @@
     "reason": "Weakest 20-day momentum (0.87%) \u2013 lagging the market. Also below 50-day SMA, confirming downtrend."
   },
   "XLI": {
-    "price": 165.98,
-    "change": 1.43,
-    "prev_close": 163.64,
-    "momentum_20d": 2.86,
-    "sma_50": 166.44,
-    "trend": "Bearish",
-    "recommendation": "Market Weight (Hold)",
-    "reason": "Neutral momentum (2.86%) \u2013 in line with sector averages.",
+    "price": 166.75,
+    "change": 0.79,
+    "prev_close": 165.43,
+    "momentum_20d": 6.99,
+    "sma_50": 165.85,
+    "trend": "Bullish",
     "name": "Industrial Select Sector SPDR",
-    "category": "Industrials"
+    "category": "Industrials",
+    "recommendation": "Overweight (Buy)",
+    "reason": "Strongest 20-day momentum (6.99%) among all sectors. Also above 50-day SMA, confirming uptrend."
   },
   "XLB": {
     "price": 48.85,
@@ -293,7 +293,7 @@
   "sector_rotation_summary": {
     "top_sector": "XLC",
     "top_momentum": 15.57,
-    "last_updated_rotation": "2026-12-22 02:35:51"
+    "last_updated_rotation": "2026-12-23 01:09:19"
   },
-  "last_updated": "2026-12-22 02:35:51"
+  "last_updated": "2026-12-23 01:09:19"
 }
